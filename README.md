@@ -1,6 +1,6 @@
-# Protomota skills
+# Project ATOM agent skills
 
-[skills.protomota.com](https://skills.protomota.com) is the public address for this collection. The skill folders below are maintained here. The reference catalog lists third-party tools separately and credits the original project for adaptations.
+The skill folders below are maintained here. The reference catalog lists third-party tools separately and credits the original project for adaptations.
 
 ## Skills you can install from this repo
 
@@ -41,14 +41,14 @@
 | [X Post Hooks](skills/x-post-hooks/SKILL.md) | Write the opening line of an X post. |
 | [YouTube Channel System](skills/youtube-channel-system/SKILL.md) | Build and improve a YouTube channel as a system. |
 
-The Mac apps host their own MCP servers. [App connection guides](https://protomota.com/mcp).
+The Mac apps host their own MCP servers. [App connection guides](https://github.com/projectatomai/mcp).
 
 ## Install once and keep your agents in sync
 
 Clone this repository once. From the checkout, link the skill into each local client that should discover it. For example, on macOS:
 
 ```sh
-git clone https://github.com/protomota/skills.git
+git clone https://github.com/projectatomai/skills.git
 cd skills
 mkdir -p ~/.claude/skills ~/.agents/skills
 ln -s "$PWD/skills/agent-council" ~/.claude/skills/agent-council
@@ -57,7 +57,7 @@ ln -s "$PWD/skills/agent-council" ~/.agents/skills/agent-council
 
 Use the skill discovery directory supported by your client. If a destination already exists, inspect it before replacing it. Run `git pull --ff-only` in the checkout to update every link, then start a fresh agent session.
 
-Each skill records its version as `metadata.version` in the `SKILL.md` front matter. Raise it whenever the skill changes. The Protomota Mac apps bundle their skill and compare this version with the copy in each agent's skill folder: **Settings** offers **Update** when the installed copy is older, and shows **Installed** when it is the same or newer.
+Each skill records its version as `metadata.version` in the `SKILL.md` front matter. Raise it whenever the skill changes. The Project ATOM Mac apps bundle their skill and compare this version with the copy in each agent's skill folder: **Settings** offers **Update** when the installed copy is older, and shows **Installed** when it is the same or newer.
 
 ## Converted skills
 

@@ -7,9 +7,9 @@ metadata:
 
 # Inkspring MCP
 
-Inkspring is a social content and newsletter studio by Protomota. Its desktop app runs
+Inkspring is a social content and newsletter studio. Its desktop app runs
 a local MCP server so an agent on the same computer can read and write in the
-workspace. Current status and setup: https://protomota.com/mcp#inkspring
+workspace. Current status and setup: https://github.com/projectatomai/mcp
 
 ## 1. Check the connection
 

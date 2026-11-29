@@ -7,9 +7,9 @@ metadata:
 
 # Jotley MCP
 
-Jotley is a voice notes and transcription app by Protomota. Its Mac app includes an
+Jotley is a voice notes and transcription app. Its Mac app includes an
 optional local MCP server that works with the library open in the app, including
-notes synced through iCloud. Current status and setup: https://protomota.com/mcp#jotley
+notes synced through iCloud. Current status and setup: https://github.com/projectatomai/mcp
 
 ## 1. Check the connection
 

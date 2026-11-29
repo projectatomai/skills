@@ -11,7 +11,7 @@ Use the local Glimmer connection on the user's Mac. Check the server's advertise
 
 ## Connect
 
-On the Mac, install the latest Glimmer into Applications. Open **Glimmer → Settings → Agent access** and enable **Share read-only summaries**. In Claude Code install the [Glimmer plugin](https://github.com/protomota/mcp/tree/main/plugins/glimmer-mcp) or use **Save Project Connection…** in Glimmer. For Codex or another local STDIO client, configure the server name `glimmer`, command `/Applications/Glimmer.app/Contents/MacOS/Glimmer` and single argument `--mcp`. Reconnect the client, list tools and try the daily read. Only enable the separate write switch if the person wants writeback.
+On the Mac, install the latest Glimmer into Applications. Open **Glimmer → Settings → Agent access** and enable **Share read-only summaries**. In Claude Code install the [Glimmer plugin](https://github.com/projectatomai/mcp/tree/main/plugins/glimmer-mcp) or use **Save Project Connection…** in Glimmer. For Codex or another local STDIO client, configure the server name `glimmer`, command `/Applications/Glimmer.app/Contents/MacOS/Glimmer` and single argument `--mcp`. Reconnect the client, list tools and try the daily read. Only enable the separate write switch if the person wants writeback.
 
 ## Read the day’s glimmer
 

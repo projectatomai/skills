@@ -7,9 +7,9 @@ metadata:
 
 # OpenTalon MCP
 
-OpenTalon is a single-user Kanban task manager for macOS by Protomota. Its data
+OpenTalon is a single-user Kanban task manager for macOS. Its data
 stays on the Mac, and its embedded MCP server lets a local agent read and update
-boards and tasks. Current status and setup: https://protomota.com/mcp#opentalon
+boards and tasks. Current status and setup: https://github.com/projectatomai/mcp
 
 ## 1. Check the connection
 
