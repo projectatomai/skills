@@ -32,6 +32,8 @@ The skill folders below are maintained here. The reference catalog lists third-p
 | [Market Scout](skills/market-scout/SKILL.md) | Find one product people already pay for and write a one-page sheet on the gap. |
 | [Nano Banana](skills/nano-banana/SKILL.md) | Make images with Google's Gemini image model. |
 | [OpenTalon MCP](skills/opentalon-mcp/SKILL.md) | Manage tasks through a local agent connection. |
+| [Project ATOM Launch](skills/project-atom-launch/SKILL.md) | Research and illustrate a Glimmer project, create Jobley roles, update the site, and launch with end-to-end checks. |
+| [Project ATOM Deploy](skills/project-atom-deploy/SKILL.md) | Test between each stage, publish to the existing host, and verify production with real proof. |
 | [Proof](skills/proof/SKILL.md) | End a task with a screenshot or recording of the real result. |
 | [Suno Song](skills/suno-song/SKILL.md) | Write songs for Suno: five options with prompt and lyrics, nothing made until you approve. |
 | [Surreal Music Art Film](skills/surreal-music-art-film/SKILL.md) | Build a music-led art film from your own references, with moodboards, image batches and motion checks. |
