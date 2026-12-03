@@ -25,6 +25,10 @@ is inconsistent, match the newest one and note the drift.
 > approval. Prepare everything up to a saved, ready draft, then stop and tell the owner. The owner
 > submits.
 
+## Rust first (hard rule)
+
+Rust is our programming language of choice across all of our products, Glimmer included. New apps, features, tools, services and firmware are written in Rust. Web pages may use HTML, CSS and JavaScript where a browser needs them, with Rust compiled to WebAssembly where it fits. Never start new work in Swift or any other platform-only language. Existing Swift, JavaScript and Python code keeps running until a planned Rust port replaces it; every product README has a "Language: Rust first" section with its status. This overrides any Swift, Xcode or SwiftUI steps below for new apps; those steps stay only for maintaining existing Swift apps until their ports land.
+
 ## Studio profile (fill in once)
 
 The pipeline refers to these values. Keep them in your agent's memory or a `STUDIO.md` next to your
